@@ -1,144 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 79, Failures: 68, Errors: 0, Skipped: 0, Time elapsed: 4.343 s <<< FAILURE! -- in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day5_testCategoryRepo_File_Exists -- Time elapsed: 0.010 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day5_testCategoryRepo_File_Exists(SpringappApplicationTests.java:144)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_testProductRepo_File_Exists -- Time elapsed: 0.005 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day5_testProductRepo_File_Exists(SpringappApplicationTests.java:150)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_testStockEntryRepo_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day5_testStockEntryRepo_File_Exists(SpringappApplicationTests.java:156)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_testStockMovementRepo_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day5_testStockMovementRepo_File_Exists(SpringappApplicationTests.java:163)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_testWarehouseRepo_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day5_testWarehouseRepo_File_Exists(SpringappApplicationTests.java:169)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_ProductRepo_Has_Repository_Annotation -- Time elapsed: 0.005 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ ProductRepo class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_ProductRepo_Has_Repository_Annotation(SpringappApplicationTests.java:190)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_CategoryRepo_Has_Repository_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryRepo class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_CategoryRepo_Has_Repository_Annotation(SpringappApplicationTests.java:214)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_StockEntryRepo_Has_Repository_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ StockEntry class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_StockEntryRepo_Has_Repository_Annotation(SpringappApplicationTests.java:238)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_StockMovementRepo_Has_Repository_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ StockMovementRepo class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_StockMovementRepo_Has_Repository_Annotation(SpringappApplicationTests.java:262)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_WareHouseRepo_Has_Repository_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ WarehouseRepo class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_WareHouseRepo_Has_Repository_Annotation(SpringappApplicationTests.java:286)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_File_Exists(SpringappApplicationTests.java:298)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_ProductController_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_ProductController_File_Exists(SpringappApplicationTests.java:305)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_StockEntryController_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+Tests run: 79, Failures: 52, Errors: 0, Skipped: 0, Time elapsed: 4.397 s <<< FAILURE! -- in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day6_test_StockEntryController_File_Exists -- Time elapsed: 0.007 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -151,87 +15,55 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_StockMovementController_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_StockMovementController_File_Exists(SpringappApplicationTests.java:318)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_WarehouseController_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
-	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
-	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_WarehouseController_File_Exists(SpringappApplicationTests.java:324)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_RestController_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ StockEntry class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_RestController_Annotation(SpringappApplicationTests.java:347)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_ProductController_Has_RestController_Annotation -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ ProductController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_ProductController_Has_RestController_Annotation(SpringappApplicationTests.java:367)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
 com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PostMapping -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PostMapping(SpringappApplicationTests.java:404)
+org.opentest4j.AssertionFailedError: ❌ No method with @PostMapping found in CategoryController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PostMapping(SpringappApplicationTests.java:401)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_GetMapping -- Time elapsed: 0.004 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_GetMapping(SpringappApplicationTests.java:430)
+org.opentest4j.AssertionFailedError: ❌ No @GetMapping method found in CategoryController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_GetMapping(SpringappApplicationTests.java:427)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PutMapping -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PutMapping(SpringappApplicationTests.java:456)
+com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PutMapping -- Time elapsed: 0.012 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PutMapping method found in CategoryController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_PutMapping(SpringappApplicationTests.java:453)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_DeleteMapping -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_DeleteMapping(SpringappApplicationTests.java:481)
+com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_DeleteMapping -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @DeleteMapping method found in CategoryController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day6_test_CategoryController_Has_DeleteMapping(SpringappApplicationTests.java:478)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day6_testCreateCategory_NoBody_StatusBadRequest -- Time elapsed: 0.075 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_testCreateCategory_NoBody_StatusBadRequest -- Time elapsed: 0.140 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<400> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -242,7 +74,7 @@ java.lang.AssertionError: Status expected:<400> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day6_testGetAllCategories_StatusNoCotent -- Time elapsed: 0.007 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_testGetAllCategories_StatusNoCotent -- Time elapsed: 0.055 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -253,70 +85,91 @@ java.lang.AssertionError: Status expected:<204> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_RequestMapping -- Time elapsed: 0.005 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_RequestMapping(SpringappApplicationTests.java:533)
+com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_RequestMapping -- Time elapsed: 0.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on CategoryController (class or methods) ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_RequestMapping(SpringappApplicationTests.java:530)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_PathVariable -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ CategoryController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_PathVariable(SpringappApplicationTests.java:563)
+com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_PathVariable -- Time elapsed: 0.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable annotation found in any method parameter of CategoryController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_CategoryController_Has_PathVariable(SpringappApplicationTests.java:560)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_RequestMapping -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ ProductController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_RequestMapping(SpringappApplicationTests.java:595)
+com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_RequestMapping -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on ProductController (class or methods) ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_RequestMapping(SpringappApplicationTests.java:592)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_RequestMapping -- Time elapsed: 0.002 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ WarehouseController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_RequestMapping(SpringappApplicationTests.java:627)
+com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_RequestMapping -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on WarehouseController (class or methods) ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_RequestMapping(SpringappApplicationTests.java:624)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_PathVariable -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ ProductController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_PathVariable(SpringappApplicationTests.java:657)
+com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_PathVariable -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of ProductController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_ProductController_Has_PathVariable(SpringappApplicationTests.java:654)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_PathVariable -- Time elapsed: 0.002 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ ProductController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_PathVariable(SpringappApplicationTests.java:686)
+com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_PathVariable -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of ProductController ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_WarehouseController_Has_PathVariable(SpringappApplicationTests.java:683)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_StockMovement_Has_RequestMapping -- Time elapsed: 0.003 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ StockMovementController class not found.
-	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:38)
-	at org.junit.jupiter.api.Assertions.fail(Assertions.java:138)
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_StockMovement_Has_RequestMapping(SpringappApplicationTests.java:718)
+com.examly.springapp.SpringappApplicationTests.Day7_test_StockMovement_Has_RequestMapping -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on StockMovementController (class or methods) ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_StockMovement_Has_RequestMapping(SpringappApplicationTests.java:715)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_CategoryService_File_Exists -- Time elapsed: 0.002 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_CategoryService_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -342,7 +195,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_StockEntryService_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_StockEntryService_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -381,7 +234,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_CategoryServiceImpl_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_CategoryServiceImpl_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -394,7 +247,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_ProductServiceImpl_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_ProductServiceImpl_File_Exists -- Time elapsed: 0.025 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -407,7 +260,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_StockEntryServiceImpl_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_StockEntryServiceImpl_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -420,7 +273,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_StockMovementServiceImpl_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_StockMovementServiceImpl_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -433,7 +286,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_WarehouseServiceImpl_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_WarehouseServiceImpl_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -446,7 +299,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testAddCategory -- Time elapsed: 0.009 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testAddCategory -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -468,7 +321,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testGetCategoryById -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testGetCategoryById -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -479,7 +332,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testUpdateCategory -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testUpdateCategory -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -501,7 +354,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied -- Time elapsed: 0.009 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -534,7 +387,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testPagination_TotalElementsExists -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testPagination_TotalElementsExists -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -545,7 +398,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testPagination_TotalPagesExists -- Time elapsed: 0.030 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testPagination_TotalPagesExists -- Time elapsed: 0.006 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -556,7 +409,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testAddProduct -- Time elapsed: 0.007 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testAddProduct -- Time elapsed: 0.006 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -567,7 +420,7 @@ java.lang.AssertionError: Status expected:<201> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllProducts -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllProducts -- Time elapsed: 0.005 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -578,7 +431,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetProductById -- Time elapsed: 0.008 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetProductById -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -589,7 +442,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateProduct -- Time elapsed: 0.008 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateProduct -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -611,7 +464,7 @@ java.lang.AssertionError: Status expected:<201> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllWarehouses -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllWarehouses -- Time elapsed: 0.007 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -655,7 +508,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetProductsBycategoryName -- Time elapsed: 0.006 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetProductsBycategoryName -- Time elapsed: 0.016 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -677,7 +530,7 @@ java.lang.AssertionError: Status expected:<200> but was:<404>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetWarehouseByLocation_NotFound -- Time elapsed: 0.015 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetWarehouseByLocation_NotFound -- Time elapsed: 0.006 s <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
 	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
@@ -723,7 +576,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists -- Time elapsed: 0.003 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -736,7 +589,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists -- Time elapsed: 0.003 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -749,7 +602,7 @@ org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists -- Time elapsed: 0.004 s <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists -- Time elapsed: 0.002 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)

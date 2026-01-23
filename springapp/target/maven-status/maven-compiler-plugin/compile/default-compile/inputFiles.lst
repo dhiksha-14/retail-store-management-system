@@ -1,6 +1,15 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/SpringappApplication.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/CategoryController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/ProductController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/StockMovementController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/WarehouseController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Category.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Product.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/StockEntry.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/StockMovement.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Warehouse.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/CategoryRepo.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/ProductRepo.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/StockEntryRepo.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/StockMovementRepo.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/WarehouseRepo.java
