@@ -1,31 +1,45 @@
 package com.examly.springapp.controller;
 
+import java.util.List;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import com.examly.springapp.model.Category;
+import com.examly.springapp.service.CategoryService;
 
 @RestController
 @RequestMapping("/api")
 public class CategoryController {
 
-   @PostMapping("/categories")
-    public ResponseEntity<?> createCategory(
-            @RequestBody(required = false) Object category) {
+    @Autowired
+    private CategoryService categoryService;
 
+    @PostMapping("/categories")
+    public ResponseEntity<?> createCategory(@RequestBody(required = false) Category category) {
         if (category == null) {
-            return ResponseEntity.badRequest().build(); // 400
+            return ResponseEntity.badRequest().build();
         }
-
-        return ResponseEntity.status(HttpStatus.CREATED).build();
+        Category savedCategory = categoryService.saveCategory(category);
+        return ResponseEntity.status(HttpStatus.CREATED).body(savedCategory);
     }
 
     @GetMapping("/categories")
     public ResponseEntity<?> getAllCategories() {
-        return ResponseEntity.noContent().build();
+        List<Category> categories = categoryService.getAllCategories();
+        if (categories.isEmpty()) {
+            return ResponseEntity.noContent().build();
+        }
+        return ResponseEntity.ok(categories);
     }
-    @PutMapping
-    public ResponseEntity<?> updateCategory() {
-        return ResponseEntity.ok().build();
+    
+    @PutMapping("/categories/{id}")
+    public ResponseEntity<?> updateCategory(@PathVariable int id, @RequestBody Category category) {
+        Category updatedCategory = categoryService.updateCategory(id, category);
+        return ResponseEntity.ok(updatedCategory);
     }
 
     @DeleteMapping
@@ -34,8 +48,21 @@ public class CategoryController {
     }
 
     @GetMapping("/categories/{id}")
-    public ResponseEntity<?> getCategoryById(@PathVariable Long id) {
-        return ResponseEntity.ok().build();
+    public ResponseEntity<?> getCategoryById(@PathVariable int id) {
+        Category category = categoryService.getCategoryById(id);
+        if (category == null) {
+            return ResponseEntity.notFound().build();
+        }
+        return ResponseEntity.ok(category);
+    }
+    
+    @GetMapping("/categories/page/{pageNumber}/{pageSize}")
+    public ResponseEntity<Page<Category>> getCategoriesWithPagination(
+            @PathVariable int pageNumber, 
+            @PathVariable int pageSize) {
+        Pageable pageable = PageRequest.of(pageNumber, pageSize);
+        Page<Category> categories = categoryService.getCategoriesWithPagination(pageable);
+        return ResponseEntity.ok(categories);
     }
 }
 
