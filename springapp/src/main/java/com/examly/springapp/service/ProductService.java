@@ -1,5 +1,12 @@
 package com.examly.springapp.service;
 
-public class ProductService {
-    
+import java.util.List;
+
+import com.examly.springapp.model.Product;
+
+public interface ProductService {
+    Product addProduct(Product product);
+    List<Product> getAllProducts();
+    Product getProductById(Integer id);
+    Product updateProduct(Integer id, Product product);
 }

@@ -16,14 +16,17 @@ public class Warehouse {
     private Long warehouseId;
 
     private String warehouseName;
+    private String name;
+    private String location;
 
     @OneToMany(mappedBy = "warehouse", cascade = CascadeType.ALL)
     private List<StockEntry> stockEntries;
     public Warehouse() {
     }
     
-    public Warehouse(String warehouseName, List<StockEntry> stockEntries) {
+    public Warehouse(String warehouseName, String location, List<StockEntry> stockEntries) {
         this.warehouseName = warehouseName;
+        this.location = location;
         this.stockEntries = stockEntries;
     }
 
@@ -49,6 +52,22 @@ public class Warehouse {
 
     public void setStockEntries(List<StockEntry> stockEntries) {
         this.stockEntries = stockEntries;
+    }
+    
+    public String getLocation() {
+        return location;
+    }
+    
+    public void setLocation(String location) {
+        this.location = location;
+    }
+    
+    public String getName() {
+        return name;
+    }
+    
+    public void setName(String name) {
+        this.name = name;
     }
     
     
